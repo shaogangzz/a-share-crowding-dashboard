@@ -1,197 +1,197 @@
 {
-  "date": "2026-12-22",
-  "status": "云端更新成功，少量行业待重试",
-  "data_quality": "五因子实时评分｜历史完整 99/100 个行业≥200交易日｜本次成功 99/100｜并发8线程｜数据源：东方财富公开行情",
-  "summary": "当前拥挤度较高：稀土、零食、休闲食品。机会雷达关注：其他数字媒体、橡胶助剂、被动元件。仍有1个行业待重试。",
+  "date": "2026-12-23",
+  "status": "云端自动更新成功",
+  "data_quality": "五因子实时评分｜历史完整 100/100 个行业≥200交易日｜本次成功 100/100｜并发8线程｜数据源：东方财富公开行情",
+  "summary": "当前拥挤度较高：餐饮、其他饰品、港口。机会雷达关注：其他数字媒体、商用载货车、黄金。全部行业历史数据已完成初始化。",
   "industries": [
     {
-      "name": "稀土",
-      "crowding": 93.1,
+      "name": "餐饮",
+      "crowding": 87.2,
       "change20": 0,
       "risk": "极度拥挤",
-      "opportunity": 35.3
-    },
-    {
-      "name": "零食",
-      "crowding": 91.0,
-      "change20": 0,
-      "risk": "极度拥挤",
-      "opportunity": 40.6
-    },
-    {
-      "name": "休闲食品",
-      "crowding": 90.7,
-      "change20": 0,
-      "risk": "极度拥挤",
-      "opportunity": 38.4
-    },
-    {
-      "name": "房产租赁经纪",
-      "crowding": 89.5,
-      "change20": 0,
-      "risk": "极度拥挤",
-      "opportunity": 44.8
-    },
-    {
-      "name": "调味发酵品Ⅱ",
-      "crowding": 88.9,
-      "change20": 0,
-      "risk": "极度拥挤",
-      "opportunity": 36.9
-    },
-    {
-      "name": "调味发酵品Ⅲ",
-      "crowding": 88.9,
-      "change20": 0,
-      "risk": "极度拥挤",
-      "opportunity": 36.9
-    },
-    {
-      "name": "钼",
-      "crowding": 88.7,
-      "change20": 0,
-      "risk": "极度拥挤",
-      "opportunity": 40.7
-    },
-    {
-      "name": "综合电商",
-      "crowding": 87.5,
-      "change20": 0,
-      "risk": "极度拥挤",
-      "opportunity": 41.6
-    },
-    {
-      "name": "磁性材料",
-      "crowding": 85.0,
-      "change20": 0,
-      "risk": "极度拥挤",
-      "opportunity": 40.5
-    },
-    {
-      "name": "烘焙食品",
-      "crowding": 84.7,
-      "change20": 0,
-      "risk": "高拥挤",
-      "opportunity": 37.2
-    },
-    {
-      "name": "房地产服务",
-      "crowding": 81.1,
-      "change20": 0,
-      "risk": "高拥挤",
-      "opportunity": 46.8
-    },
-    {
-      "name": "厨房小家电",
-      "crowding": 80.8,
-      "change20": 14.4,
-      "risk": "高拥挤",
-      "opportunity": 23.8
+      "opportunity": 46.3
     },
     {
       "name": "其他饰品",
-      "crowding": 78.2,
+      "crowding": 86.9,
       "change20": 0,
-      "risk": "高拥挤",
-      "opportunity": 47.3
+      "risk": "极度拥挤",
+      "opportunity": 45.6
     },
     {
-      "name": "复合肥",
-      "crowding": 77.0,
+      "name": "港口",
+      "crowding": 82.9,
+      "change20": 2.6,
+      "risk": "高拥挤",
+      "opportunity": 31.2
+    },
+    {
+      "name": "瓷砖地板",
+      "crowding": 82.6,
+      "change20": 0,
+      "risk": "高拥挤",
+      "opportunity": 35.6
+    },
+    {
+      "name": "金属包装",
+      "crowding": 81.8,
+      "change20": 0,
+      "risk": "高拥挤",
+      "opportunity": 38.6
+    },
+    {
+      "name": "水产养殖",
+      "crowding": 81.7,
+      "change20": -3.9,
+      "risk": "高拥挤",
+      "opportunity": 41.7
+    },
+    {
+      "name": "橡胶助剂",
+      "crowding": 80.2,
+      "change20": -11.0,
+      "risk": "高拥挤",
+      "opportunity": 45.6
+    },
+    {
+      "name": "渔业",
+      "crowding": 78.9,
+      "change20": -8.9,
+      "risk": "高拥挤",
+      "opportunity": 42.3
+    },
+    {
+      "name": "冰洗",
+      "crowding": 77.1,
+      "change20": 0,
+      "risk": "高拥挤",
+      "opportunity": 44.6
+    },
+    {
+      "name": "钼",
+      "crowding": 76.2,
       "change20": 0,
       "risk": "高拥挤",
       "opportunity": 43.5
     },
     {
-      "name": "白酒Ⅱ",
-      "crowding": 76.7,
-      "change20": 0,
-      "risk": "高拥挤",
-      "opportunity": 37.7
-    },
-    {
-      "name": "白酒Ⅲ",
-      "crowding": 76.7,
-      "change20": 0,
-      "risk": "高拥挤",
-      "opportunity": 37.7
-    },
-    {
-      "name": "食品饮料",
+      "name": "白色家电",
       "crowding": 75.9,
       "change20": 0,
       "risk": "高拥挤",
-      "opportunity": 41.3
+      "opportunity": 45.5
     },
     {
-      "name": "机床工具",
-      "crowding": 75.3,
+      "name": "铁路运输",
+      "crowding": 75.8,
       "change20": 0,
       "risk": "高拥挤",
-      "opportunity": 38.4
+      "opportunity": 42.3
     },
     {
-      "name": "乳品",
-      "crowding": 74.3,
-      "change20": -3.9,
-      "risk": "高拥挤",
-      "opportunity": 37.6
-    },
-    {
-      "name": "种子",
-      "crowding": 73.0,
+      "name": "端到端供应链服务",
+      "crowding": 72.7,
       "change20": 0,
       "risk": "高拥挤",
-      "opportunity": 38.5
+      "opportunity": 39.1
     },
     {
       "name": "其他农产品加工",
-      "crowding": 72.4,
+      "crowding": 71.5,
       "change20": -7.3,
       "risk": "高拥挤",
       "opportunity": 31.0
     },
     {
-      "name": "物业管理",
-      "crowding": 70.1,
+      "name": "油田服务",
+      "crowding": 71.3,
       "change20": 0,
       "risk": "高拥挤",
-      "opportunity": 49.5
+      "opportunity": 44.4
     },
     {
-      "name": "租赁",
-      "crowding": 69.6,
+      "name": "油服工程",
+      "crowding": 68.8,
       "change20": 0,
       "risk": "中度拥挤",
-      "opportunity": 26.2
+      "opportunity": 43.7
     },
     {
-      "name": "航运",
-      "crowding": 69.4,
-      "change20": 0,
-      "risk": "中度拥挤",
-      "opportunity": 48.1
-    },
-    {
-      "name": "预加工食品",
+      "name": "综合电商",
       "crowding": 68.3,
       "change20": 0,
       "risk": "中度拥挤",
-      "opportunity": 43.1
+      "opportunity": 45.9
     },
     {
-      "name": "饮料乳品",
-      "crowding": 66.1,
+      "name": "保险Ⅱ",
+      "crowding": 67.4,
+      "change20": -6.6,
+      "risk": "中度拥挤",
+      "opportunity": 50.5
+    },
+    {
+      "name": "保险Ⅲ",
+      "crowding": 67.4,
+      "change20": -6.6,
+      "risk": "中度拥挤",
+      "opportunity": 50.5
+    },
+    {
+      "name": "股份制银行Ⅲ",
+      "crowding": 66.9,
+      "change20": 4.5,
+      "risk": "中度拥挤",
+      "opportunity": 42.6
+    },
+    {
+      "name": "厨房小家电",
+      "crowding": 66.8,
+      "change20": 9.9,
+      "risk": "中度拥挤",
+      "opportunity": 33.5
+    },
+    {
+      "name": "胶黏剂及胶带",
+      "crowding": 65.7,
+      "change20": -6.2,
+      "risk": "中度拥挤",
+      "opportunity": 35.0
+    },
+    {
+      "name": "铁路公路",
+      "crowding": 65.6,
       "change20": 0,
       "risk": "中度拥挤",
-      "opportunity": 43.2
+      "opportunity": 45.5
     },
     {
-      "name": "商用载客车",
+      "name": "油气及炼化工程",
+      "crowding": 65.1,
+      "change20": 0,
+      "risk": "中度拥挤",
+      "opportunity": 42.3
+    },
+    {
+      "name": "调味发酵品Ⅱ",
       "crowding": 64.5,
       "change20": 0,
       "risk": "中度拥挤",
-      "opportunity": 47.6
+      "opportunity": 43.4
+    },
+    {
+      "name": "调味发酵品Ⅲ",
+      "crowding": 64.5,
+      "change20": 0,
+      "risk": "中度拥挤",
+      "opportunity": 43.4
+    },
+    {
+      "name": "工程机械整机",
+      "crowding": 64.4,
+      "change20": 0,
+      "risk": "中度拥挤",
+      "opportunity": 46.4
     },
     {
       "name": "焦煤",
@@ -208,53 +208,95 @@
       "opportunity": 37.5
     },
     {
-      "name": "啤酒",
+      "name": "城商行Ⅲ",
+      "crowding": 63.8,
+      "change20": 1.7,
+      "risk": "中度拥挤",
+      "opportunity": 44.1
+    },
+    {
+      "name": "磁性材料",
+      "crowding": 63.0,
+      "change20": -12.9,
+      "risk": "中度拥挤",
+      "opportunity": 43.7
+    },
+    {
+      "name": "航运港口",
+      "crowding": 62.7,
+      "change20": -8.4,
+      "risk": "中度拥挤",
+      "opportunity": 45.6
+    },
+    {
+      "name": "酒店餐饮",
       "crowding": 62.4,
       "change20": 0,
       "risk": "中度拥挤",
-      "opportunity": 46.7
+      "opportunity": 43.3
     },
     {
-      "name": "煤炭开采",
-      "crowding": 62.3,
-      "change20": -13.6,
+      "name": "蓄电池及其他电池",
+      "crowding": 61.0,
+      "change20": 0,
       "risk": "中度拥挤",
       "opportunity": 43.2
     },
     {
-      "name": "渔业",
-      "crowding": 62.2,
+      "name": "银行",
+      "crowding": 60.2,
+      "change20": 3.2,
+      "risk": "中度拥挤",
+      "opportunity": 49.9
+    },
+    {
+      "name": "银行Ⅱ",
+      "crowding": 60.2,
+      "change20": 3.2,
+      "risk": "中度拥挤",
+      "opportunity": 49.9
+    },
+    {
+      "name": "快递",
+      "crowding": 59.4,
+      "change20": 4.5,
+      "risk": "中度拥挤",
+      "opportunity": 42.4
+    },
+    {
+      "name": "乳品",
+      "crowding": 59.0,
+      "change20": -3.9,
+      "risk": "中度拥挤",
+      "opportunity": 37.5
+    },
+    {
+      "name": "纺织鞋类制造",
+      "crowding": 58.8,
+      "change20": 28.6,
+      "risk": "中度拥挤",
+      "opportunity": 46.4
+    },
+    {
+      "name": "国有大型银行Ⅲ",
+      "crowding": 58.2,
+      "change20": 5.0,
+      "risk": "中度拥挤",
+      "opportunity": 55.9
+    },
+    {
+      "name": "白酒Ⅱ",
+      "crowding": 58.0,
       "change20": 0,
       "risk": "中度拥挤",
-      "opportunity": 52.3
+      "opportunity": 37.6
     },
     {
-      "name": "水产养殖",
-      "crowding": 61.2,
+      "name": "白酒Ⅲ",
+      "crowding": 58.0,
       "change20": 0,
       "risk": "中度拥挤",
-      "opportunity": 52.8
-    },
-    {
-      "name": "院线",
-      "crowding": 60.8,
-      "change20": 6.8,
-      "risk": "中度拥挤",
-      "opportunity": 47.4
-    },
-    {
-      "name": "机场",
-      "crowding": 60.4,
-      "change20": -1.6,
-      "risk": "中度拥挤",
-      "opportunity": 42.1
-    },
-    {
-      "name": "磷肥及磷化工",
-      "crowding": 59.1,
-      "change20": 0,
-      "risk": "中度拥挤",
-      "opportunity": 45.3
+      "opportunity": 37.6
     },
     {
       "name": "自动化设备",
@@ -264,11 +306,18 @@
       "opportunity": 45.6
     },
     {
-      "name": "快递",
-      "crowding": 57.8,
-      "change20": 2.7,
+      "name": "农商行Ⅲ",
+      "crowding": 57.2,
+      "change20": 3.8,
       "risk": "中度拥挤",
-      "opportunity": 45.0
+      "opportunity": 47.5
+    },
+    {
+      "name": "彩电",
+      "crowding": 57.2,
+      "change20": 0,
+      "risk": "中度拥挤",
+      "opportunity": 46.1
     },
     {
       "name": "模拟芯片设计",
@@ -285,18 +334,11 @@
       "opportunity": 51.0
     },
     {
-      "name": "氨纶",
-      "crowding": 56.5,
-      "change20": 1.3,
+      "name": "机场",
+      "crowding": 56.7,
+      "change20": -2.2,
       "risk": "中度拥挤",
-      "opportunity": 52.6
-    },
-    {
-      "name": "镍",
-      "crowding": 56.5,
-      "change20": 0,
-      "risk": "中度拥挤",
-      "opportunity": 43.2
+      "opportunity": 43.9
     },
     {
       "name": "诊断服务",
@@ -306,32 +348,25 @@
       "opportunity": 53.8
     },
     {
-      "name": "园林工程",
+      "name": "人力资源服务",
       "crowding": 56.2,
       "change20": 0,
       "risk": "中度拥挤",
-      "opportunity": 52.8
+      "opportunity": 50.7
     },
     {
-      "name": "煤炭",
-      "crowding": 55.2,
-      "change20": 0,
+      "name": "院线",
+      "crowding": 56.1,
+      "change20": -1.3,
       "risk": "中度拥挤",
-      "opportunity": 48.1
+      "opportunity": 50.4
     },
     {
-      "name": "水力发电",
-      "crowding": 54.8,
-      "change20": -1.6,
+      "name": "卫浴电器",
+      "crowding": 54.9,
+      "change20": 0,
       "risk": "中性",
-      "opportunity": 41.5
-    },
-    {
-      "name": "股份制银行Ⅲ",
-      "crowding": 53.9,
-      "change20": 4.5,
-      "risk": "中性",
-      "opportunity": 51.6
+      "opportunity": 43.5
     },
     {
       "name": "光学元件",
@@ -348,18 +383,32 @@
       "opportunity": 54.1
     },
     {
-      "name": "钾肥",
-      "crowding": 52.5,
+      "name": "交通运输",
+      "crowding": 53.2,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 51.6
+      "opportunity": 48.2
     },
     {
-      "name": "管材",
-      "crowding": 52.1,
+      "name": "钾肥",
+      "crowding": 52.9,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 44.0
+      "opportunity": 52.2
+    },
+    {
+      "name": "水产饲料",
+      "crowding": 52.8,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 44.8
+    },
+    {
+      "name": "海洋捕捞",
+      "crowding": 52.2,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 44.4
     },
     {
       "name": "半导体材料",
@@ -369,39 +418,11 @@
       "opportunity": 47.4
     },
     {
-      "name": "黄金",
-      "crowding": 51.4,
-      "change20": -22.8,
-      "risk": "中性",
-      "opportunity": 58.3
-    },
-    {
-      "name": "粮食种植",
-      "crowding": 51.2,
-      "change20": -7.5,
-      "risk": "中性",
-      "opportunity": 49.1
-    },
-    {
-      "name": "核力发电",
-      "crowding": 51.1,
-      "change20": 1.9,
-      "risk": "中性",
-      "opportunity": 57.6
-    },
-    {
-      "name": "线下药店",
-      "crowding": 50.8,
+      "name": "其他家居用品",
+      "crowding": 50.4,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 41.7
-    },
-    {
-      "name": "熟食",
-      "crowding": 50.2,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 55.8
+      "opportunity": 46.5
     },
     {
       "name": "IT服务Ⅱ",
@@ -502,20 +523,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "产业地产",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "人力资源服务",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "人工景区",
       "crowding": 50.0,
       "change20": 0,
@@ -531,6 +538,13 @@
     },
     {
       "name": "仪器仪表",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "休闲食品",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -712,13 +726,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "其他家居用品",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "其他家电Ⅱ",
       "crowding": 50.0,
       "change20": 0,
@@ -741,6 +748,20 @@
     },
     {
       "name": "其他建材Ⅲ",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "其他橡胶制品",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "其他汽车零部件",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -817,13 +838,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "其他运输设备",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "其他通信设备",
       "crowding": 50.0,
       "change20": 0,
@@ -894,6 +908,20 @@
       "opportunity": 50.0
     },
     {
+      "name": "农产品加工",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "农化制品",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "农林牧渔",
       "crowding": 50.0,
       "change20": 0,
@@ -901,14 +929,14 @@
       "opportunity": 50.0
     },
     {
-      "name": "冰洗",
+      "name": "农用机械",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
       "opportunity": 50.0
     },
     {
-      "name": "冶钢原料",
+      "name": "农药",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -930,20 +958,6 @@
     },
     {
       "name": "制冷空调设备",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "动物保健Ⅱ",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "动物保健Ⅲ",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1083,27 +1097,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "卫浴制品",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "卫浴电器",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "印刷",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "印刷包装机械",
       "crowding": 50.0,
       "change20": 0,
@@ -1111,21 +1104,7 @@
       "opportunity": 50.0
     },
     {
-      "name": "印染",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "原料药",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "原材料供应链服务",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1188,7 +1167,14 @@
       "opportunity": 50.0
     },
     {
-      "name": "固废治理",
+      "name": "啤酒",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "园林工程",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1335,13 +1321,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "家居用品",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "家用电器",
       "crowding": 50.0,
       "change20": 0,
@@ -1377,6 +1356,13 @@
       "opportunity": 50.0
     },
     {
+      "name": "小金属",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "工业金属",
       "crowding": 50.0,
       "change20": 0,
@@ -1399,6 +1385,13 @@
     },
     {
       "name": "工程咨询服务Ⅲ",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "工程机械器件",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1440,13 +1433,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "彩电",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "影视动漫制作",
       "crowding": 50.0,
       "change20": 0,
@@ -1454,7 +1440,7 @@
       "opportunity": 50.0
     },
     {
-      "name": "成品家居",
+      "name": "房产租赁经纪",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1469,6 +1455,13 @@
     },
     {
       "name": "房地产开发",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "房地产服务",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1524,6 +1517,13 @@
       "opportunity": 50.0
     },
     {
+      "name": "教育运营及其他",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "文化用品",
       "crowding": 50.0,
       "change20": 0,
@@ -1539,6 +1539,13 @@
     },
     {
       "name": "旅游及景区",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "旅游综合",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1594,14 +1601,14 @@
       "opportunity": 50.0
     },
     {
-      "name": "期货",
+      "name": "机器人",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
       "opportunity": 50.0
     },
     {
-      "name": "机器人",
+      "name": "机床工具",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1622,6 +1629,20 @@
       "opportunity": 50.0
     },
     {
+      "name": "林业Ⅱ",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "林业Ⅲ",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "果蔬加工",
       "crowding": 50.0,
       "change20": 0,
@@ -1630,13 +1651,6 @@
     },
     {
       "name": "检测服务",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "棉纺",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1706,13 +1720,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "水泥制造",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "汽车",
       "crowding": 50.0,
       "change20": 0,
@@ -1741,35 +1748,14 @@
       "opportunity": 50.0
     },
     {
+      "name": "汽车零部件",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "油品石化贸易",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "油服工程",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "油气及炼化工程",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "油田服务",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "海洋捕捞",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1797,7 +1783,28 @@
       "opportunity": 50.0
     },
     {
+      "name": "涤纶",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "清洁小家电",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "游戏Ⅱ",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "游戏Ⅲ",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1833,6 +1840,13 @@
     },
     {
       "name": "炼化及贸易",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "烘焙食品",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1881,6 +1895,13 @@
       "opportunity": 50.0
     },
     {
+      "name": "熟食",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "燃料电池",
       "crowding": 50.0,
       "change20": 0,
@@ -1902,7 +1923,7 @@
       "opportunity": 50.0
     },
     {
-      "name": "物流",
+      "name": "物业管理",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -1959,13 +1980,6 @@
     },
     {
       "name": "玻纤制造",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "瓷砖地板",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2119,13 +2133,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "白色家电",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "百货",
       "crowding": 50.0,
       "change20": 0,
@@ -2154,6 +2161,13 @@
       "opportunity": 50.0
     },
     {
+      "name": "磷肥及磷化工",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "社会服务",
       "crowding": 50.0,
       "change20": 0,
@@ -2161,7 +2175,21 @@
       "opportunity": 50.0
     },
     {
-      "name": "端到端供应链服务",
+      "name": "种子",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "种植业",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "稀土",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2175,7 +2203,7 @@
       "opportunity": 50.0
     },
     {
-      "name": "纯碱",
+      "name": "粮油加工",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2259,13 +2287,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "综合电力设备商",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "美容护理",
       "crowding": 50.0,
       "change20": 0,
@@ -2288,6 +2309,13 @@
     },
     {
       "name": "肉制品",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "肉鸡养殖",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2357,13 +2385,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "蓄电池及其他电池",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "血液制品",
       "crowding": 50.0,
       "change20": 0,
@@ -2400,27 +2421,6 @@
     },
     {
       "name": "计算机设备",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "证券Ⅱ",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "证券Ⅲ",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "贵金属",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2469,6 +2469,13 @@
       "opportunity": 50.0
     },
     {
+      "name": "车身附件及饰件",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "轨交设备Ⅱ",
       "crowding": 50.0,
       "change20": 0,
@@ -2491,6 +2498,13 @@
     },
     {
       "name": "软件开发",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "软饮料",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2595,14 +2609,7 @@
       "opportunity": 50.0
     },
     {
-      "name": "酒店餐饮",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "金属包装",
+      "name": "金属制品",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2665,13 +2672,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "钨",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "钴",
       "crowding": 50.0,
       "change20": 0,
@@ -2694,6 +2694,13 @@
     },
     {
       "name": "铜",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "铝",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2756,6 +2763,13 @@
       "opportunity": 50.0
     },
     {
+      "name": "非白酒",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "非运动服装",
       "crowding": 50.0,
       "change20": 0,
@@ -2777,13 +2791,6 @@
       "opportunity": 50.0
     },
     {
-      "name": "非银金融",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
       "name": "面板",
       "crowding": 50.0,
       "change20": 0,
@@ -2791,14 +2798,14 @@
       "opportunity": 50.0
     },
     {
-      "name": "鞋帽及其他",
+      "name": "预加工食品",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
       "opportunity": 50.0
     },
     {
-      "name": "风力发电",
+      "name": "风电整机",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2819,6 +2826,27 @@
       "opportunity": 50.0
     },
     {
+      "name": "食品加工",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "食品及饲料添加剂",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
+      "name": "食品饮料",
+      "crowding": 50.0,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 50.0
+    },
+    {
       "name": "食用菌",
       "crowding": 50.0,
       "change20": 0,
@@ -2826,14 +2854,7 @@
       "opportunity": 50.0
     },
     {
-      "name": "餐饮",
-      "crowding": 50.0,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.0
-    },
-    {
-      "name": "饰品",
+      "name": "饮料乳品",
       "crowding": 50.0,
       "change20": 0,
       "risk": "中性",
@@ -2861,11 +2882,11 @@
       "opportunity": 40.1
     },
     {
-      "name": "农商行Ⅲ",
-      "crowding": 49.3,
-      "change20": 1.9,
+      "name": "空调",
+      "crowding": 49.1,
+      "change20": 1.1,
       "risk": "中性",
-      "opportunity": 49.8
+      "opportunity": 53.4
     },
     {
       "name": "航天装备Ⅲ",
@@ -2875,6 +2896,27 @@
       "opportunity": 46.1
     },
     {
+      "name": "线下药店",
+      "crowding": 48.8,
+      "change20": 0,
+      "risk": "中性",
+      "opportunity": 41.7
+    },
+    {
+      "name": "水力发电",
+      "crowding": 48.6,
+      "change20": -3.9,
+      "risk": "中性",
+      "opportunity": 45.0
+    },
+    {
+      "name": "租赁",
+      "crowding": 48.5,
+      "change20": 3.0,
+      "risk": "中性",
+      "opportunity": 42.2
+    },
+    {
       "name": "航天装备Ⅱ",
       "crowding": 48.5,
       "change20": -19.1,
@@ -2882,11 +2924,18 @@
       "opportunity": 46.5
     },
     {
-      "name": "胶黏剂及胶带",
-      "crowding": 48.4,
-      "change20": -6.2,
+      "name": "镍",
+      "crowding": 48.0,
+      "change20": 0,
       "risk": "中性",
-      "opportunity": 34.9
+      "opportunity": 43.1
+    },
+    {
+      "name": "动力煤",
+      "crowding": 47.9,
+      "change20": -7.1,
+      "risk": "中性",
+      "opportunity": 52.6
     },
     {
       "name": "通信设备",
@@ -2897,66 +2946,45 @@
     },
     {
       "name": "炼油化工",
-      "crowding": 47.6,
+      "crowding": 47.5,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 52.4
+      "opportunity": 54.4
     },
     {
-      "name": "林业Ⅱ",
-      "crowding": 47.1,
+      "name": "管材",
+      "crowding": 47.4,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 56.2
+      "opportunity": 45.3
     },
     {
-      "name": "林业Ⅲ",
-      "crowding": 47.1,
+      "name": "冶钢辅料",
+      "crowding": 47.0,
+      "change20": -3.7,
+      "risk": "中性",
+      "opportunity": 55.2
+    },
+    {
+      "name": "复合肥",
+      "crowding": 46.0,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 56.2
+      "opportunity": 50.7
     },
     {
-      "name": "铁路运输",
-      "crowding": 46.9,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 50.3
-    },
-    {
-      "name": "农化制品",
-      "crowding": 46.5,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 51.1
-    },
-    {
-      "name": "涂料",
-      "crowding": 46.5,
-      "change20": -16.6,
-      "risk": "中性",
-      "opportunity": 53.2
-    },
-    {
-      "name": "银行",
+      "name": "核力发电",
       "crowding": 45.7,
-      "change20": 2.9,
+      "change20": -0.8,
       "risk": "中性",
-      "opportunity": 59.4
+      "opportunity": 56.6
     },
     {
-      "name": "银行Ⅱ",
-      "crowding": 45.7,
-      "change20": 2.9,
-      "risk": "中性",
-      "opportunity": 59.4
-    },
-    {
-      "name": "航运港口",
-      "crowding": 45.2,
+      "name": "保健品",
+      "crowding": 45.1,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 53.3
+      "opportunity": 45.4
     },
     {
       "name": "半导体设备",
@@ -2966,18 +2994,18 @@
       "opportunity": 51.5
     },
     {
+      "name": "电信运营商",
+      "crowding": 44.6,
+      "change20": 3.6,
+      "risk": "中性",
+      "opportunity": 53.9
+    },
+    {
       "name": "半导体",
       "crowding": 44.5,
       "change20": 0,
       "risk": "中性",
       "opportunity": 55.0
-    },
-    {
-      "name": "空调",
-      "crowding": 44.3,
-      "change20": 0.7,
-      "risk": "中性",
-      "opportunity": 54.1
     },
     {
       "name": "影视院线",
@@ -2987,25 +3015,25 @@
       "opportunity": 50.2
     },
     {
-      "name": "肉鸡养殖",
+      "name": "原材料供应链服务",
       "crowding": 43.6,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 48.2
+      "opportunity": 56.5
     },
     {
-      "name": "车身附件及饰件",
-      "crowding": 43.4,
-      "change20": 0,
+      "name": "洗护用品",
+      "crowding": 43.3,
+      "change20": -5.5,
       "risk": "中性",
-      "opportunity": 51.3
+      "opportunity": 47.0
     },
     {
-      "name": "农药",
-      "crowding": 43.1,
+      "name": "家居用品",
+      "crowding": 43.2,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 47.7
+      "opportunity": 46.2
     },
     {
       "name": "通信网络设备及器件",
@@ -3015,25 +3043,11 @@
       "opportunity": 56.2
     },
     {
-      "name": "油气开采Ⅱ",
-      "crowding": 42.9,
+      "name": "航空运输",
+      "crowding": 42.5,
       "change20": 0,
       "risk": "中性",
-      "opportunity": 54.4
-    },
-    {
-      "name": "油气开采Ⅲ",
-      "crowding": 42.9,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 54.4
-    },
-    {
-      "name": "国有大型银行Ⅲ",
-      "crowding": 42.7,
-      "change20": 4.4,
-      "risk": "中性",
-      "opportunity": 66.2
+      "opportunity": 52.1
     },
     {
       "name": "其他医疗服务",
@@ -3043,46 +3057,18 @@
       "opportunity": 44.4
     },
     {
-      "name": "食品加工",
-      "crowding": 41.5,
-      "change20": 0,
+      "name": "涂料",
+      "crowding": 42.0,
+      "change20": -16.7,
       "risk": "中性",
-      "opportunity": 48.0
+      "opportunity": 55.5
     },
     {
-      "name": "国际工程",
-      "crowding": 41.4,
-      "change20": 0,
+      "name": "高速公路",
+      "crowding": 41.6,
+      "change20": 3.1,
       "risk": "中性",
-      "opportunity": 51.7
-    },
-    {
-      "name": "信托",
-      "crowding": 41.3,
-      "change20": -11.1,
-      "risk": "中性",
-      "opportunity": 50.5
-    },
-    {
-      "name": "城商行Ⅲ",
-      "crowding": 41.1,
-      "change20": 0.8,
-      "risk": "中性",
-      "opportunity": 56.9
-    },
-    {
-      "name": "涤纶",
-      "crowding": 40.3,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 55.8
-    },
-    {
-      "name": "保健品",
-      "crowding": 40.1,
-      "change20": 0,
-      "risk": "中性",
-      "opportunity": 46.5
+      "opportunity": 59.9
     },
     {
       "name": "数字芯片设计",
@@ -3092,18 +3078,25 @@
       "opportunity": 59.1
     },
     {
-      "name": "电信运营商",
-      "crowding": 39.2,
-      "change20": 5.0,
+      "name": "鞋帽及其他",
+      "crowding": 39.9,
+      "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 56.2
+      "opportunity": 47.0
     },
     {
-      "name": "纺织鞋类制造",
-      "crowding": 38.4,
-      "change20": 19.0,
+      "name": "氨纶",
+      "crowding": 38.9,
+      "change20": 0.7,
       "risk": "低拥挤",
-      "opportunity": 44.6
+      "opportunity": 53.2
+    },
+    {
+      "name": "印染",
+      "crowding": 38.1,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 54.4
     },
     {
       "name": "医疗服务",
@@ -3113,32 +3106,18 @@
       "opportunity": 61.8
     },
     {
-      "name": "商用车",
-      "crowding": 37.2,
-      "change20": -10.5,
+      "name": "航空机场",
+      "crowding": 37.9,
+      "change20": 0.4,
       "risk": "低拥挤",
-      "opportunity": 53.8
+      "opportunity": 65.8
     },
     {
-      "name": "种植业",
-      "crowding": 36.5,
+      "name": "国际工程",
+      "crowding": 37.8,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 47.7
-    },
-    {
-      "name": "保险Ⅱ",
-      "crowding": 36.1,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 62.8
-    },
-    {
-      "name": "保险Ⅲ",
-      "crowding": 36.1,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 62.8
+      "opportunity": 51.7
     },
     {
       "name": "医疗研发外包",
@@ -3148,11 +3127,18 @@
       "opportunity": 60.4
     },
     {
-      "name": "粮油加工",
-      "crowding": 34.6,
-      "change20": 0,
+      "name": "煤炭开采",
+      "crowding": 35.1,
+      "change20": -10.3,
       "risk": "低拥挤",
-      "opportunity": 49.3
+      "opportunity": 57.0
+    },
+    {
+      "name": "粮食种植",
+      "crowding": 35.0,
+      "change20": -14.6,
+      "risk": "低拥挤",
+      "opportunity": 53.1
     },
     {
       "name": "文字媒体",
@@ -3160,6 +3146,13 @@
       "change20": 0,
       "risk": "低拥挤",
       "opportunity": 58.8
+    },
+    {
+      "name": "成品家居",
+      "crowding": 33.6,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 60.2
     },
     {
       "name": "数字媒体",
@@ -3176,13 +3169,6 @@
       "opportunity": 62.6
     },
     {
-      "name": "高速公路",
-      "crowding": 33.2,
-      "change20": 2.8,
-      "risk": "低拥挤",
-      "opportunity": 56.7
-    },
-    {
       "name": "元件",
       "crowding": 33.1,
       "change20": -26.0,
@@ -3197,18 +3183,25 @@
       "opportunity": 63.4
     },
     {
-      "name": "教育出版",
-      "crowding": 32.7,
-      "change20": 12.9,
+      "name": "零食",
+      "crowding": 32.5,
+      "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 60.3
+      "opportunity": 55.2
     },
     {
-      "name": "港口",
-      "crowding": 30.7,
-      "change20": -0.3,
+      "name": "油气开采Ⅱ",
+      "crowding": 30.9,
+      "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 47.6
+      "opportunity": 58.3
+    },
+    {
+      "name": "油气开采Ⅲ",
+      "crowding": 30.9,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 58.3
     },
     {
       "name": "印制电路板",
@@ -3218,18 +3211,18 @@
       "opportunity": 65.5
     },
     {
-      "name": "游戏Ⅱ",
-      "crowding": 30.0,
+      "name": "物流",
+      "crowding": 30.3,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 54.5
+      "opportunity": 52.5
     },
     {
-      "name": "游戏Ⅲ",
-      "crowding": 30.0,
+      "name": "产业地产",
+      "crowding": 30.1,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 54.5
+      "opportunity": 59.8
     },
     {
       "name": "被动元件",
@@ -3239,25 +3232,11 @@
       "opportunity": 66.3
     },
     {
-      "name": "农产品加工",
-      "crowding": 29.6,
+      "name": "综合电力设备商",
+      "crowding": 29.0,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 50.3
-    },
-    {
-      "name": "金属制品",
-      "crowding": 29.5,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 50.5
-    },
-    {
-      "name": "橡胶助剂",
-      "crowding": 29.4,
-      "change20": -7.7,
-      "risk": "低拥挤",
-      "opportunity": 68.5
+      "opportunity": 52.9
     },
     {
       "name": "集成电路封测",
@@ -3274,74 +3253,60 @@
       "opportunity": 59.8
     },
     {
-      "name": "水产饲料",
+      "name": "印刷",
       "crowding": 28.0,
       "change20": 0,
       "risk": "低拥挤",
       "opportunity": 51.4
     },
     {
-      "name": "铁路公路",
-      "crowding": 27.6,
+      "name": "航运",
+      "crowding": 27.3,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 56.2
+      "opportunity": 59.6
     },
     {
-      "name": "航空机场",
-      "crowding": 27.1,
-      "change20": 0.4,
+      "name": "商用载客车",
+      "crowding": 26.8,
+      "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 65.7
+      "opportunity": 57.0
+    },
+    {
+      "name": "钨",
+      "crowding": 26.7,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 55.2
+    },
+    {
+      "name": "其他运输设备",
+      "crowding": 25.7,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 53.5
     },
     {
       "name": "商用载货车",
-      "crowding": 26.0,
-      "change20": -9.1,
+      "crowding": 23.3,
+      "change20": -7.9,
       "risk": "低拥挤",
-      "opportunity": 62.1
+      "opportunity": 67.7
     },
     {
-      "name": "动力煤",
-      "crowding": 25.1,
-      "change20": -7.0,
+      "name": "商用车",
+      "crowding": 23.1,
+      "change20": -9.3,
       "risk": "低拥挤",
-      "opportunity": 58.4
+      "opportunity": 61.8
     },
     {
-      "name": "冶钢辅料",
-      "crowding": 24.1,
-      "change20": -3.7,
-      "risk": "低拥挤",
-      "opportunity": 58.4
-    },
-    {
-      "name": "洗护用品",
-      "crowding": 23.8,
-      "change20": -5.5,
-      "risk": "低拥挤",
-      "opportunity": 46.9
-    },
-    {
-      "name": "航空运输",
-      "crowding": 22.9,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 52.0
-    },
-    {
-      "name": "交通运输",
+      "name": "冶钢原料",
       "crowding": 22.1,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 56.9
-    },
-    {
-      "name": "铝",
-      "crowding": 21.8,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 61.0
+      "opportunity": 54.1
     },
     {
       "name": "其他数字媒体",
@@ -3351,111 +3316,144 @@
       "opportunity": 74.9
     },
     {
-      "name": "旅游综合",
-      "crowding": 21.5,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 61.6
-    },
-    {
-      "name": "非白酒",
-      "crowding": 19.5,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 56.2
-    },
-    {
-      "name": "工程机械整机",
-      "crowding": 19.0,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 58.7
-    },
-    {
-      "name": "其他橡胶制品",
-      "crowding": 18.3,
-      "change20": 0,
-      "risk": "低拥挤",
-      "opportunity": 64.1
-    },
-    {
       "name": "工程机械",
-      "crowding": 17.9,
+      "crowding": 21.2,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 57.2
+      "opportunity": 55.8
     },
     {
-      "name": "小金属",
-      "crowding": 16.9,
+      "name": "教育出版",
+      "crowding": 20.8,
+      "change20": 4.6,
+      "risk": "低拥挤",
+      "opportunity": 63.8
+    },
+    {
+      "name": "黄金",
+      "crowding": 20.5,
+      "change20": -14.2,
+      "risk": "低拥挤",
+      "opportunity": 67.1
+    },
+    {
+      "name": "风力发电",
+      "crowding": 20.1,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 55.6
+      "opportunity": 53.7
     },
     {
-      "name": "风电整机",
-      "crowding": 16.8,
+      "name": "信托",
+      "crowding": 19.5,
+      "change20": -7.1,
+      "risk": "低拥挤",
+      "opportunity": 57.3
+    },
+    {
+      "name": "水泥制造",
+      "crowding": 19.4,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 64.1
+      "opportunity": 63.3
     },
     {
-      "name": "农用机械",
+      "name": "煤炭",
+      "crowding": 18.7,
+      "change20": -14.5,
+      "risk": "低拥挤",
+      "opportunity": 58.9
+    },
+    {
+      "name": "棉纺",
+      "crowding": 18.0,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 59.1
+    },
+    {
+      "name": "饰品",
+      "crowding": 17.1,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 55.2
+    },
+    {
+      "name": "卫浴制品",
+      "crowding": 15.3,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 53.1
+    },
+    {
+      "name": "非银金融",
       "crowding": 14.1,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 53.3
+      "opportunity": 62.3
     },
     {
-      "name": "软饮料",
-      "crowding": 13.8,
+      "name": "纯碱",
+      "crowding": 13.3,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 57.9
+      "opportunity": 65.1
     },
     {
-      "name": "工程机械器件",
-      "crowding": 13.6,
+      "name": "动物保健Ⅱ",
+      "crowding": 12.1,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 54.3
+      "opportunity": 55.0
     },
     {
-      "name": "食品及饲料添加剂",
-      "crowding": 12.9,
+      "name": "动物保健Ⅲ",
+      "crowding": 12.1,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 59.6
+      "opportunity": 55.0
     },
     {
-      "name": "教育运营及其他",
-      "crowding": 12.5,
+      "name": "贵金属",
+      "crowding": 12.0,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 65.3
+      "opportunity": 62.2
     },
     {
-      "name": "其他汽车零部件",
-      "crowding": 11.6,
+      "name": "证券Ⅱ",
+      "crowding": 11.8,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 54.6
+      "opportunity": 62.5
     },
     {
-      "name": "汽车零部件",
-      "crowding": 10.9,
+      "name": "证券Ⅲ",
+      "crowding": 11.8,
       "change20": 0,
       "risk": "低拥挤",
-      "opportunity": 57.2
+      "opportunity": 62.5
+    },
+    {
+      "name": "期货",
+      "crowding": 11.7,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 58.6
+    },
+    {
+      "name": "固废治理",
+      "crowding": 9.6,
+      "change20": 0,
+      "risk": "低拥挤",
+      "opportunity": 59.7
     }
   ],
-  "history_points": 25741,
+  "history_points": 26000,
   "history_progress": {
-    "complete": 99,
+    "complete": 100,
     "total": 100,
-    "missing": 1,
-    "failed": [
-      "核力发电"
-    ]
+    "missing": 0,
+    "failed": []
   }
 }
